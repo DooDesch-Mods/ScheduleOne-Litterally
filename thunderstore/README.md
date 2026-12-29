@@ -2,6 +2,8 @@
 
 > 🛟 **Need help or found a bug?** Get support at [support.doodesch.de/litterally](https://support.doodesch.de/litterally).
 
+> 🕕 **Updates on Thunderstore:** To avoid flooding Thunderstore with small releases, I upload there at most once a day, so it can be a bit behind. If you want the newest version right away, get it from [GitHub](https://github.com/DooDesch-Mods/ScheduleOne-Litterally/releases/latest).
+
 > Schedule I's litter is a known performance sink - every scrap is a real object with a
 > rigidbody, colliders and its own save entry. Litterally routes all of it into a cheap
 > instanced field and only makes the trash near you real. You get the vanilla amount of
